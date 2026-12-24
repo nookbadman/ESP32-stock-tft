@@ -12,16 +12,16 @@
 
 <table>
   <tr>
-    <td align="center" width="25%"><img src="docs/images/logo.jpg" alt="stock! tft Logo" width="220"><br><sub><b>โลโก้ stock! tft</b></sub></td>
     <td align="center" width="25%"><img src="docs/images/screen-home.jpg" alt="หน้าหลัก" width="220"><br><sub><b>หน้าหลัก (Home)</b></sub></td>
     <td align="center" width="25%"><img src="docs/images/screen-watchlist.jpg" alt="รายการโปรด" width="220"><br><sub><b>รายการโปรด + ปัดซ้ายลบ</b></sub></td>
     <td align="center" width="25%"><img src="docs/images/screen-detail.jpg" alt="รายละเอียด MTS-GOLD" width="220"><br><sub><b>รายละเอียดหุ้น / ทองคำ</b></sub></td>
+    <td align="center" width="25%"><img src="docs/images/screen-chart-scrub.jpg" alt="แตะลากดูราคากราฟ" width="220"><br><sub><b>แตะลากดูราคาบนกราฟ (Scrub)</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/images/screen-chart-scrub.jpg" alt="แตะลากดูราคากราฟ" width="220"><br><sub><b>แตะลากดูราคาบนกราฟ (Scrub)</b></sub></td>
     <td align="center"><img src="docs/images/screen-search.jpg" alt="ค้นหาหุ้น" width="220"><br><sub><b>ค้นหาหุ้น + ตัวกรองหมวดหมู่</b></sub></td>
     <td align="center"><img src="docs/images/screen-keyboard.jpg" alt="คีย์บอร์ดสัมผัส" width="220"><br><sub><b>คีย์บอร์ดค้นหาบนหน้าจอ</b></sub></td>
     <td align="center"><img src="docs/images/screen-qr-setup.jpg" alt="QR Setup" width="220"><br><sub><b>QR Setup &amp; Wi-Fi AP</b></sub></td>
+    <td></td>
   </tr>
 </table>
 
@@ -127,7 +127,7 @@ esp32-stock-tft/
 | `optimize_gfx.py` | สคริปต์ pre-build สำหรับ PlatformIO ที่บังคับ `-O3` เฉพาะส่วนกราฟิก/UI (`lvgl`, `tft_espi`, `dime_ui.cpp`, `main.cpp`) เพื่อเร่ง FPS โดยไม่กระทบความเสถียรของ Wi-Fi/TLS |
 | `.gitignore` | ยกเว้นไฟล์ build/editor (`.pio/`, `.vscode/`, `compile_commands.json`, `*.pyc`, ฯลฯ) ไม่ให้ถูก commit |
 | `README.md` | เอกสารอธิบายสถาปัตยกรรม วิธีใช้งาน ขาเชื่อมต่อ และหน้าที่ของแต่ละไฟล์ในโปรเจกต์ |
-| `docs/images/` | เก็บไฟล์ภาพ banner (`banner.jpg`), โลโก้ (`logo.jpg`) และภาพตัวอย่างหน้าจอการใช้งานจริงบนฮาร์ดแวร์ทั้ง 7 หน้า (`screen-*.jpg`) |
+| `docs/images/` | เก็บไฟล์ภาพ banner (`banner.jpg`), โลโก้สำหรับ Social preview ของ repo (`logo.jpg`) และภาพตัวอย่างหน้าจอการใช้งานจริงบนฮาร์ดแวร์ทั้ง 7 หน้า (`screen-*.jpg`) |
 
 ### โฟลเดอร์ `include/` (Header & Configuration)
 | ไฟล์ | หน้าที่ |
