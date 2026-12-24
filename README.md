@@ -205,3 +205,4 @@ pio device monitor -b 115200
 | `ROT 0` / `ROT 2` / `INV 0` / `INV 1` | หมุนหน้าจอ / สลับการกลับสีจอ |
 | `WIFI <SSID> <PASS>` | ตั้งค่าและเชื่อม Wi-Fi พร้อมบันทึกลง NVS |
 | `AIURL <url>` / `AIMODEL <model>` / `AIKEY <key>` | ตั้งค่า endpoint, model และ API key ของ AI Inference |
+หมายเหตุสร้างเพื่อ การศึกษา
